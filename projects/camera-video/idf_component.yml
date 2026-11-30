@@ -1,0 +1,3 @@
+dependencies:
+  eye_cam:
+    path: "${EH_PROJECT_DIR}/eye_cam"

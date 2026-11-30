@@ -1,0 +1,13 @@
+{
+  "id": "cc795d17-ba5b-4494-aa4c-a644fb1ba552",
+  "name": "ESP32-S3-EYE Camera Video Preview",
+  "description": "Run the official Espressif ESP-BSP live camera-to-LCD video preview on ESP32-S3-EYE using the OV2640 sensor and 240x240 display.",
+  "boards": [
+    "espressif/esp32-s3-eye"
+  ],
+  "upstream": "https://github.com/espressif/esp-bsp/tree/f41dbaa49e8943cf273abcd74297341d3791a869/examples/display_camera_video",
+  "tags": [
+    "factory"
+  ],
+  "author_id": "espressif"
+}
