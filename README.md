@@ -11,6 +11,9 @@ EspHub projects and firmware examples for Espressif ESP-EYE vision kit series.
 | Slug | Name | Boards |
 | --- | --- | --- |
 | `camera-video` | ESP32-S3-EYE Camera Video Preview | `espressif/esp32-s3-eye` |
+| `eye-human-face-recognition` | ESP32-S3-EYE Human Face Recognition | `espressif/esp32-s3-eye` |
+| `eye-object-detect` | ESP32-S3-EYE Object Detect (Human Face) | `espressif/esp32-s3-eye` |
+| `eye-qrcode-recognition` | ESP32-S3-EYE QR Code Recognition | `espressif/esp32-s3-eye` |
 
 ## Return to EspHub Bootloader
 

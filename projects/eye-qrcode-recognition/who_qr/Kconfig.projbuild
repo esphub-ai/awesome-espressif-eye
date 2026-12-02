@@ -1,0 +1,5 @@
+menu "esp-who: yield2idle"
+    config MAX_TASK_LOOP_TIME
+        int "max task loop time in seconds"
+        default 1
+endmenu

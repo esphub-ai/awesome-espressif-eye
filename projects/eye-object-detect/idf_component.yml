@@ -1,0 +1,3 @@
+dependencies:
+  who_obj_det:
+    path: "${EH_PROJECT_DIR}/who_obj_det"
