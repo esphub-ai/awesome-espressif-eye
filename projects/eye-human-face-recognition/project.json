@@ -1,7 +1,7 @@
 {
   "id": "429b0610-4d8f-4029-9e3b-ffa0abe73e37",
-  "name": "ESP32-S3-EYE Human Face Recognition",
-  "description": "EspHub port of espressif/esp-who (commit b39e2fe5) for Espressif ESP32-S3-EYE. Runs real-time human face detection (human_face_detect_msrmnp_s8_v1) and face recognition (human_face_feat_mfn_s8_v1) on the OV2640 camera and 240x240 LCD with on-board button controls to enroll, recognize, and delete faces stored in flash FATFS.",
+  "name": "ESP-WHO Human Face Recognition",
+  "description": "EspHub port of espressif/esp-who (commit b39e2fe5) for Espressif ESP32-S3-EYE and ESP32-S3-Korvo-2. Runs real-time human face detection (human_face_detect_msrmnp_s8_v1) and face recognition (human_face_feat_mfn_s8_v1) on the camera and LCD with button controls to enroll, recognize, and delete faces stored in flash FATFS.",
   "boards": [
     "espressif/esp32-s3-eye"
   ],
