@@ -1,7 +1,7 @@
 {
   "id": "cc795d17-ba5b-4494-aa4c-a644fb1ba552",
   "name": "ESP32-S3-EYE Camera Video Preview",
-  "description": "Run the official Espressif ESP-BSP live camera-to-LCD video preview on ESP32-S3-EYE using the OV2640 sensor and 240x240 display.",
+  "description": "EspHub port of espressif/esp-bsp (commit f41dbaa4) for Espressif ESP32-S3-EYE. Run the official Espressif ESP-BSP live camera-to-LCD video preview on ESP32-S3-EYE using the OV2640 sensor and 240x240 display.",
   "boards": [
     "espressif/esp32-s3-eye"
   ],
