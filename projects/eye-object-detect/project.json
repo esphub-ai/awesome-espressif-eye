@@ -1,5 +1,5 @@
 {
-  "id": "00000000-0000-4000-8000-000000000102",
+  "id": "bfb2ef3b-bfcc-435f-843f-f3fa6e52b121",
   "name": "ESP32-S3-EYE Object Detect (Human Face)",
   "description": "EspHub port of espressif/esp-who (commit b39e2fe5) for Espressif ESP32-S3-EYE. Runs real-time object detection using the built-in human_face_detect (human_face_detect_msrmnp_s8_v1) model with bounding box and 5-keypoint landmark overlays directly on the 240x240 LCD from the OV2640 camera.",
   "boards": [
@@ -16,6 +16,12 @@
     {
       "file": "images/cover.png",
       "is_cover": true
+    },
+    {
+      "file": "images/multi-face.png"
+    },
+    {
+      "file": "images/idle-preview.png"
     }
   ]
 }
