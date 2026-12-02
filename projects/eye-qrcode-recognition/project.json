@@ -1,0 +1,26 @@
+{
+  "id": "2688a5c5-63a7-4b81-a8c3-1d640c67259f",
+  "name": "ESP32-S3-EYE QR Code Recognition",
+  "description": "EspHub port of espressif/esp-who (commit b39e2fe5) for Espressif ESP32-S3-EYE. Scans and decodes QR codes in real time from the OV2640 camera using quirc and overlays decoded text on the 240x240 LCD via LVGL.",
+  "boards": [
+    "espressif/esp32-s3-eye"
+  ],
+  "upstream": "https://github.com/espressif/esp-who/tree/b39e2fe55d035a9ba1332ec62c3bcff6f96a794e/examples/qrcode_recognition",
+  "tags": [
+    "camera",
+    "vision"
+  ],
+  "author_id": "espressif",
+  "images": [
+    {
+      "file": "images/cover.png",
+      "is_cover": true
+    },
+    {
+      "file": "images/wifi-qr.png"
+    },
+    {
+      "file": "images/scanning.png"
+    }
+  ]
+}

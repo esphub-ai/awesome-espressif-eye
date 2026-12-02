@@ -1,0 +1,3 @@
+dependencies:
+  who_qr:
+    path: "${EH_PROJECT_DIR}/who_qr"
